@@ -7,7 +7,7 @@ The code and resources will be released soon.
 ## Status
 
 - nuPlan-devkit adapted for end-to-end VLM driving agent ()
-- DriveMind dataset ()
-- Checkpoints for driving agents such as *CoT* and *CoT_grpo* ()
+- DriveMind dataset: https://huggingface.co/datasets/SXR001/DriveMind
+- Checkpoints for driving agents *CoT* and *CoT_grpo* ()
 
 Release is in progress. Please stay tuned for updates.
